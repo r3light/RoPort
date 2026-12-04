@@ -1,6 +1,6 @@
 # RoPort
 
-An unofficial rebrand + modification of the Rubiks-Head Roblox WebPort. Original code and engine integration by [Rubiks-Head](https://github.com/Rubiks-Head/Roblox-Webport). The original license remains in LICENSE. Not affiliated with Roblox Corporation.
+An unofficial rebrand + modification of the Rubiks-Head Roblox WebPort. Original code and engine integration by [Rubiks-Head](https://github.com/Rubiks-Head/RobloxWebport). The original license remains in LICENSE. Not affiliated with Roblox Corporation.
 
 ## Disclaimer
 
